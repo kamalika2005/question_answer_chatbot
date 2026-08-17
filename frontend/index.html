@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KnowBot AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="page">
+
+    <main class="app-container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="brand">
+
+                <div class="bot-logo">
+                    🤖
+                </div>
+
+                <div>
+                    <h1>KnowBot AI</h1>
+
+                    <p>
+                        Hybrid IR + Knowledge-Based Question Answering Chatbot
+                    </p>
+                </div>
+
+            </div>
+
+            <button
+                class="clear-btn"
+                onclick="clearChat()"
+            >
+                <i class="fa-solid fa-trash"></i>
+                Clear Chat
+            </button>
+
+        </header>
+
+
+        <!-- MODE SECTION -->
+        <section class="mode-section">
+
+            <div class="mode-buttons">
+
+                <button
+                    class="mode-btn active"
+                    id="smartBtn"
+                    onclick="selectMode('smart')"
+                >
+                    🤖 Smart Mode
+                </button>
+
+                <button
+                    class="mode-btn"
+                    id="irBtn"
+                    onclick="selectMode('ir')"
+                >
+                    📚 IR-Based QA
+                </button>
+
+                <button
+                    class="mode-btn"
+                    id="knowledgeBtn"
+                    onclick="selectMode('knowledge')"
+                >
+                    🏥 Knowledge QA
+                </button>
+
+            </div>
+
+            <div class="current-mode">
+                Current Mode:
+                <strong id="currentMode">Smart</strong>
+            </div>
+
+        </section>
+
+
+        <!-- CHAT AREA -->
+        <section class="chat-container">
+
+            <div
+                class="chat-messages"
+                id="chatMessages"
+            >
+
+                <!-- Welcome message -->
+                <div class="message bot-message">
+
+                    <div class="avatar">
+                        🤖
+                    </div>
+
+                    <div class="message-content">
+
+                        <div class="message-name">
+                            KnowBot AI
+                        </div>
+
+                        <div class="message-text">
+                            Hello! I'm KnowBot AI 🤖
+                            <br>
+                            Ask me questions from documents or the
+                            healthcare knowledge base.
+                            <br>
+                            I'll do my best to answer you!
+                        </div>
+
+                        <div class="message-time">
+                            Just now
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Suggestions -->
+                <div class="suggestions">
+
+                    <div class="suggestion-title">
+                        ✨ Try these examples:
+                    </div>
+
+                    <div class="suggestion-list">
+
+                        <button onclick="useExample('Who created Python?')">
+                            Who created Python?
+                        </button>
+
+                        <button onclick="useExample('What is diabetes?')">
+                            What is diabetes?
+                        </button>
+
+                        <button onclick="useExample('What are symptoms of diabetes?')">
+                            Symptoms of diabetes
+                        </button>
+
+                        <button onclick="useExample('What is hypertension?')">
+                            What is hypertension?
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INPUT -->
+       <!-- INPUT -->
+<section class="input-section">
+
+    <textarea
+        id="questionInput"
+        placeholder="Type your question here..."
+        rows="1"
+    ></textarea>
+
+    <button
+        class="send-btn"
+        id="sendBtn"
+    >
+        <i class="fa-solid fa-paper-plane"></i>
+        Send
+    </button>
+
+</section>
+
+
+<div class="input-hint">
+    Press Enter to send • Shift + Enter for new line
+</div>
+
+</main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

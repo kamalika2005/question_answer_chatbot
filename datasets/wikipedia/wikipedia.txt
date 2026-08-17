@@ -1,0 +1,5 @@
+Artificial Intelligence is a branch of computer science that focuses on creating intelligent machines that can perform tasks requiring human intelligence.
+
+Python is a high-level programming language created by Guido van Rossum. Python was first released in 1991.
+
+Machine Learning is a subset of Artificial Intelligence that allows computers to learn from data.
